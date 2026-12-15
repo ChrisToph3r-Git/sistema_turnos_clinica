@@ -1,0 +1,21 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
+
+# Variables de entorno
+.env
