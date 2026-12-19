@@ -122,7 +122,7 @@ También se comprobó que el sistema rechaza cédulas incorrectas, edades negati
 
 ## Uso de inteligencia artificial
 
-Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta de apoyo para organizar la estructura del programa, generar código, implementar validaciones, diseñar la interfaz gráfica y resolver errores.
+Durante el desarrollo del proyecto se utilizó Codex como herramienta de apoyo para organizar la estructura del programa, generar código, implementar validaciones, diseñar la interfaz gráfica y resolver errores.
 
 Las instrucciones principales estuvieron relacionadas con la creación de clases encapsuladas, el manejo de vectores y matrices, la construcción de la interfaz gráfica con Tkinter y la generación de reportes.
 
